@@ -26,7 +26,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
  - Practiced creating files and directories.
  - Learned to navigated between directories.
  - Practiced listing files and displaying file contents.
- - Started learning IP Addressing and subnetting .
+ - Started learning IP Addressing and subnetting.
 # Day 3 - Linux File Operations and Networking
 ## Networking Theory.
  - Learned the difference between TCP and UDP.
