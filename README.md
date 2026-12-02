@@ -1,12 +1,12 @@
  Cybersecurity-Journey
 My cybersecurity learning journey, starting from networking fundamentals and Linux basics 
-# Day 1-2
+# Day 1
 - Learned the OSI model (7 layers).
 - Started learning TCP/IP Model.
 - Set up Ubuntu in Virtualbox.
 - learned basic Linux terminal commands: `whoami`, `pwd`, `ls`, `cd` 
 - Discovered Linux is case-sensitive.
-# Day 3
+# Day 2
 ## Networking Foundamentals
 - Stated learning about IP addresses.
 - Learned the difference between public and private IP addresses.
@@ -27,7 +27,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
  - Learned to navigated between directories.
  - Practiced listing files and displaying file contents.
  - Started learning IP Addressing and subnetting .
-# Day 4 - Linux File Operations and Networking
+# Day 3 - Linux File Operations and Networking
 ## Networking Theory.
  - Learned the difference between TCP and UDP.
  - Learned what network ports are and why they are used.
@@ -39,7 +39,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
   `mv copy.txt renamed.txt`,
   `rm renamed.txt`,
   `ls -l`
-# Day 5 - Networking & Linux Practice
+# Day 4 - Networking & Linux Practice
 ## Networking.
   - Reviewed ARP and the relationship between IP and MAC addresses.
   - learned ARP Request (Broadcast) and ARP Reply (Unicast).
@@ -52,7 +52,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
   - `history` - viewed previously used commands.
  ## Key Takeways.
   - ARP helps a device find the MAC address associated with an IP Address on the local network.
- # Day 6 - DHCP Practical Lab
+ # Day 5 - DHCP Practical Lab
  ## commands Used
   - `Ip addr`
   - `Ip route`
@@ -65,7 +65,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
   - `ip addr` - displays network interfaces and IP addresses.
   - `ip route` - displays the routing table.
   - The Default Gateway forwards traffic to other networks.
- # Day 7 - DNS Practical
+ # Day 6 - DNS Practical
  ## DNS Lookup
   - Used `nslookup` to query DNS records and resolve domain names, 
   `nslookup google.com`.
@@ -110,7 +110,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
   - SOA = DNS zone administrative information.
   - DNS translates domain names into information computers can use.
   - `nslookup`, `dig`, and `host` are DNS lookup tools.
- # Day 8-NAT and PAT Practical 
+ # Day 7 - NAT and PAT Practical 
  ## Network Configuration
   - Used `ip addr` to inspect network interfaces and IP configuration.
   - Used `ip route` to identify the default gateway and routing information.
@@ -136,7 +136,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
   - NAT = IP address translation.
   - PAT = IP and port translation.
   - PAT allows multiple devices to share one public IP address.
- # Day 9 - Routing & Switching
+ # Day 8 - Routing & Switching
  ## Theory covered
   - Hub vs Switch vs Router.
   - OSI Layer 2 and Layer 3.
@@ -179,7 +179,7 @@ My cybersecurity learning journey, starting from networking fundamentals and Lin
   - How the Default Gateway is used.
   - How to inspect the neighbor Table.
   - How Traceroute works using UDP and ICMP. 
- # Day 10 - Network troubleshooting 
+ # Day 9 - Network troubleshooting 
  ## Introduction
   - Network Troubleshooting is the process of identifying, diagnosing, and resolving network connectivity problems.
   - The goal is to locate the source of a network problem systematically instead of changing setting randomly.
