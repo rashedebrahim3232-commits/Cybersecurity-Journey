@@ -1,8 +1,7 @@
 # Networking
 This section documents my networking learning journey , from fundamental to practical troubleshooting.
 ## Learning Progress 
-- [Original Networking Notes]
-  (Original-Notes.md) - Original notes covering the topics studied.
+- [Original Networking Notes](Original-Notes.md) - Original notes covering the topics studied.
 ## Topics Covered
 1. Networking Fundamentals
 2. IP Addressing and subnetting
