@@ -1,5 +1,5 @@
 # Review Day 1 - OSI & TCP/IP Models
-##1. OSI Model
+## 1. OSI Model
 ### The OSI Model consists of 7 layers:
 - Layer 1 - Physical: Transmits raw bits.
 - Layer 2 - Data link: Uses Mac addresses.
