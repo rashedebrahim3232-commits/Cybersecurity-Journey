@@ -44,11 +44,16 @@
 - Allows more efficient IP Address allocation.
 ## 6. Linux Practical Commands 
 ### Display Network Interface and IP Addresses
-- `ip addr`
-- Displays network interfaces and their assigned IP addresses.
+- `ip addr` : Displays network interfaces and their assigned IP addresses.
 ### Display the Routing Table 
-- `ip route`
-**Displays routing information, including the default gateway.**
+- `ip route` : Displays routing information, including the default gateway.
 ### Check the Route to a Destination 
-- `ip route get 8.8.8.8` 
+- `ip route get 8.8.8.8` : Shows which route and network interface the system uses to reach the destination IP Address.
+## 7. Key Takeways
+- IPv4 uses 32-bit addresses.
+- Public and Private IP addresses serve different purposes.
+- Subnet Masks separate network and host portions.
+- CIDR notation represents the network prefix length.
+- Subnetting divides networks into smaller logical networks.
+- Linux provides commands to inspect IP configuration and routing information.
 
