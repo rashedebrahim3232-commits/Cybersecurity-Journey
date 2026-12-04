@@ -48,7 +48,7 @@
 - Displays network interfaces and their assigned IP addresses.
 ### Display the Routing Table 
 - `ip route`
-** Displays routing information, including the default gateway.
+**Displays routing information, including the default gateway.**
 ### Check the Route to a Destination 
 - `ip route get 8.8.8.8` 
 
