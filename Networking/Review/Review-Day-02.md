@@ -26,4 +26,23 @@
 1. Network portion: Identifies the network.
 2. Host Portion: Identifies individual devices within the network.
 3. CIDR: Represents the number of network bits.
-## 4. 
+## 4. Network Address & Broadcast Address 
+- Network Address: Identifies a specific network.
+- Broadcast Address: Used to send traffic to all device within a subnet.
+- Usable Host Addresses: Addresses available for devices within a subnet.
+### Example:
+- Network: `192.168.1.0/24`
+- First Host: `192.168.1.1`
+- Last Host: `192.168.1.254`
+- Broadcast: `192.168.1.255`
+## 5. Subnetting
+- Subnetting is the process of dividing a larger network into smaller logical networks.
+### Main Benefits:
+- Organizes network addressing.
+- Reduces broadcast traffic within each subnet.
+- Improves network management.
+- Allows more efficient IP Address allocation.
+## 6. Linux Practical Commands 
+### Display Network Interface and IP Addresses
+- `ip addr`
+Displays network interfaces and their assigned IP addresses.
