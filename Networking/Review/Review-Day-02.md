@@ -44,5 +44,5 @@
 - Allows more efficient IP Address allocation.
 ## 6. Linux Practical Commands 
 ### Display Network Interface and IP Addresses
-- `ip addr`
-Displays network interfaces and their assigned IP addresses.
+ `ip addr`
+- Displays network interfaces and their assigned IP addresses.
