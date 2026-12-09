@@ -37,7 +37,21 @@
 - Permissions: Rules that determine who can read, write, or execute files.
 - Process: A running instance of a program.
 - Package: A software unit that can be installed on the system.
-- Package Manager: A tool used to install, update, and remove software packages.
--   
-- 
-
+- Package Manager: A tool used to install, update, and remove software packages. 
+## 4. Linux System Architecture 
+### The main components can be understood through the following simplified order: 
+1. Hardware: Physical computer components.
+2. Kernel: Manages hardware and system resources.
+3. Shell: Interprets and executes commands.
+4. Terminal: Provides the text interface through which the user interact with the shell.
+5. Application: Programs used by the user.
+### These components work together to allow users and applications to interact with computer hardware.
+## 5. Linux Distributions 
+### The following Linux distributions were introduced:
+1. Ubuntu: A beginner-friendly distribution commonly used for desktops and servers.
+2. Debian: A distribution known for stability and used as a base for other distributions.
+3. Kali Linux: A distribution designed for penetration testing and security assessment.
+4. Fedora: A distribution known for adopting relatively recent technology.
+5. Arch Linux: A flexible distribution that provides extensive control over system configuration.
+- Practical decision: Start learning with the existing Ubuntu virtual machine in VirtualBox. No additional distribution installation is required at this stage.
+## 6. Key Takeaways 
