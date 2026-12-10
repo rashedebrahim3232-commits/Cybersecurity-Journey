@@ -3,10 +3,10 @@
 ### What is Linux? 
 - Linux is a family of open-source operating systems built around the Linux kernel.
 ### Linux is widely used in: 
-1. Servers.
-2. Personal computers.
-3. Embedded systems.
-4. Cybersecurity environments.
+- Servers.
+- Personal computers.
+- Embedded systems.
+- Cybersecurity environments.
 ### Linux vs. Windows 
 - Linux: Open-source, highly customizable, and widely used in servers and cybersecurity.
 - Windows: A proprietary operating system developed by Microsoft and commonly used on personal computers.
@@ -23,15 +23,15 @@
 - A Linux Distribution is an operating System built around the Linux Kernel, together with software, tools, and other components.
 ## 3. Hardware and Basic System Terminology
 ### Computer Hardware 
-- Hardware: The Physical component a computer.
+- Hardware: The Physical components of a computer.
 - Software: Programs and applications that run on a computer.
 - CPU (Central processing Unit): Executes instructions and performs calculations.
 - RAM (Random Access Memory): Temporary memory used by running programs.
 - Disk/Storage: Stores data and files.
-- Motherboard: The main circuit board connecting computer component.
+- Motherboard: The main circuit board connecting computer components.
 - NIC (Network Interface Card): Allows a computer to connect to a network.
 ### Basic System Terminology
-- Terminal/CLI (Command-Line Interface): A text-based interface used to interact with the system.
+- Terminal/CLI (Command-Line Interface): A text-based interface that allows users to interact with the system.
 - Shell: A Program that reads, interprets, and executes commands.
 - File System: The structure used to organize and manage files and directories.
 - Permissions: Rules that determine who can read, write, or execute files.
@@ -40,20 +40,20 @@
 - Package Manager: A tool used to install, update, and remove software packages. 
 ## 4. Linux System Architecture 
 ### The main components can be understood through the following simplified order: 
-1. Hardware: Physical computer components.
-2. Kernel: Manages hardware and system resources.
-3. Shell: Interprets and executes commands.
-4. Terminal: Provides the text interface through which the user interact with the shell.
-5. Application: Programs used by the user.
+- Hardware: Physical computer components.
+- Kernel: manages hardware and system resources.
+- Shell: interprets and executes commands.
+- Terminal: provides the text interface through which the user interact with the shell.
+- Applications: programs used by the user.
 ### These components work together to allow users and applications to interact with computer hardware.
 ## 5. Linux Distributions 
 ### The following Linux distributions were introduced:
-1. Ubuntu: A beginner-friendly distribution commonly used for desktops and servers.
-2. Debian: A distribution known for stability and used as a base for other distributions.
-3. Kali Linux: A distribution designed for penetration testing and security assessment.
-4. Fedora: A distribution known for adopting relatively recent technology.
-5. Arch Linux: A flexible distribution that provides extensive control over system configuration.
-- Practical decision: Start learning with the existing Ubuntu virtual machine in VirtualBox. No additional distribution installation is required at this stage.
+- Ubuntu: A beginner-friendly distribution commonly used for desktops and servers.
+-  Debian: A distribution known for stability and used as a base for other distributions.
+- Kali Linux: A distribution designed for penetration testing and security assessment.
+- Fedora: A distribution known for adopting relatively recent technology.
+- Arch Linux: A flexible distribution that provides extensive control over system configuration.
+#### Practical decision: Start learning with the existing Ubuntu virtual machine in VirtualBox. No additional distribution installation is required at this stage.
 ## 6. Key Takeaways 
 - Linux systems are built around the Linux Kernel.
 - Open Source does not necessarily mean free of charge.
