@@ -20,4 +20,23 @@
 ### Daemon/Service 
 - A background process that provides a system or application service.
 ## 3. Storage and File System Concepts. 
--
+### Partition
+- A logical division of a storage device.
+### Mount 
+- Making a filesystem accessible through a directory called a mount point
+### Mount Points
+- Directories used to access mounted filesystems, such as: /mnt, /media
+## 4. Environment Variable 
+### Environment Variables 
+- Variables that store information used by programs and the operating system.
+### PATH 
+- An environment variable containing directories where the shell searches for executable commands.
+## 5. Networking Basics 
+### IP Address 
+- A numerical address used to identify a device on a network.
+### Port 
+- A logical communication endpoint used by network services and applications.
+### SSH(Secure Shell)
+- A protocol used to securely access and manage remote systems.
+## 6. Practical Ubuntu Commands 
+- The following commands were executed in the Ubuntu Terminal.
